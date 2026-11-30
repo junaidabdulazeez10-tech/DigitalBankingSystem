@@ -1,0 +1,25 @@
+{
+  "accounts" : {
+    "101" : {
+      "accountId" : 101,
+      "owner" : "Junaid",
+      "balance" : 1100,
+      "transactionHistory" : [ {
+        "transactionId" : 1,
+        "type" : "DEPOSIT",
+        "fromAccountId" : null,
+        "toAccountId" : 101,
+        "amount" : 200,
+        "date" : "2026-11-29T14:14:45.1538441"
+      }, {
+        "transactionId" : 2,
+        "type" : "WITHDRAWAL",
+        "fromAccountId" : 101,
+        "toAccountId" : null,
+        "amount" : 100,
+        "date" : "2026-11-29T14:15:04.182494"
+      } ]
+    }
+  },
+  "nextTransactionId" : 3
+}
